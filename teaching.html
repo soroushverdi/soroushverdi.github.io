@@ -5,8 +5,8 @@ title: Teaching
 data: teaching
 ---
     <div class="eyebrow">Teaching</div>
-    <h1>{{ site.data.teaching.headline | escape }}</h1>
-    <p class="lede">{{ site.data.teaching.intro | escape }}</p>
+    <h1>{{ site.data.teaching.headline | strip_newlines | replace: '</p><p>', '<br><br>' | replace: '<p>', '' | replace: '</p>', '' }}</h1>
+    <p class="lede">{{ site.data.teaching.intro | strip_newlines | replace: '</p><p>', '<br><br>' | replace: '<p>', '' | replace: '</p>', '' }}</p>
 
 {% for g in site.data.teaching.groups %}    <div class="block">
       <div class="row">
@@ -14,9 +14,9 @@ data: teaching
         <div class="items">
 {% for c in g.courses %}          <div class="item titem">
             <div>
-              <h3>{{ c.title | escape }} <span class="role">({{ c.role | escape }})</span></h3>
-              <div class="t-prog">{{ c.program | escape }}</div>{% if c.note != "" and c.note %}
-              <div class="t-note">{{ c.note | escape | newline_to_br }}</div>{% endif %}
+              <h3>{{ c.title | strip_newlines | replace: '</p><p>', '<br><br>' | replace: '<p>', '' | replace: '</p>', '' }} <span class="role">({{ c.role | escape }})</span></h3>
+              <div class="t-prog">{{ c.program | strip_newlines | replace: '</p><p>', '<br><br>' | replace: '<p>', '' | replace: '</p>', '' }}</div>{% if c.note != "" and c.note %}
+              <div class="t-note">{{ c.note | strip_newlines | replace: '</p><p>', '<br><br>' | replace: '<p>', '' | replace: '</p>', '' }}</div>{% endif %}
             </div>
             <div class="t-year">{{ c.years | escape }}</div>
           </div>

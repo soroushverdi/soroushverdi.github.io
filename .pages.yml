@@ -12,10 +12,16 @@ content:
     fields:
       - name: headline
         label: Big headline
-        type: string
+        type: rich-text
+        options:
+          format: html
+          switcher: false
       - name: intro
         label: Introduction paragraph
-        type: text
+        type: rich-text
+        options:
+          format: html
+          switcher: false
         description: The paragraph under the headline.
       - name: page_description
         label: Description for Google
@@ -29,10 +35,16 @@ content:
     fields:
       - name: headline
         label: Page headline
-        type: string
+        type: rich-text
+        options:
+          format: html
+          switcher: false
       - name: intro
         label: Introduction paragraph
-        type: text
+        type: rich-text
+        options:
+          format: html
+          switcher: false
       - name: areas_heading
         label: Title above the research areas
         type: string
@@ -47,10 +59,16 @@ content:
             type: string
           - name: summary
             label: Short summary (shown on the Home page)
-            type: text
+            type: rich-text
+            options:
+              format: html
+              switcher: false
           - name: description
             label: Full description (shown on the Research page)
-            type: text
+            type: rich-text
+            options:
+              format: html
+              switcher: false
           - name: topics
             label: Topics (small labels)
             type: string
@@ -75,14 +93,23 @@ content:
         fields:
           - name: title
             label: Paper title
-            type: text
+            type: rich-text
+            options:
+              format: html
+              switcher: false
           - name: authors
             label: Authors (full names)
-            type: text
+            type: rich-text
+            options:
+              format: html
+              switcher: false
             description: Your own name is shown in bold automatically.
           - name: status
             label: Status
-            type: string
+            type: rich-text
+            options:
+              format: html
+              switcher: false
             description: For example "Under review at ..." or "Data collection ongoing".
           - name: highlight
             label: Highlight this status (blue dot)
@@ -95,10 +122,16 @@ content:
     fields:
       - name: headline
         label: Page headline
-        type: string
+        type: rich-text
+        options:
+          format: html
+          switcher: false
       - name: intro
         label: Introduction paragraph
-        type: text
+        type: rich-text
+        options:
+          format: html
+          switcher: false
       - name: groups
         label: Teaching groups
         type: object
@@ -114,19 +147,28 @@ content:
             fields:
               - name: title
                 label: Course name
-                type: string
+                type: rich-text
+                options:
+                  format: html
+                  switcher: false
               - name: role
                 label: Your role (for example Tutor)
                 type: string
               - name: program
                 label: Program and university
-                type: string
+                type: rich-text
+                options:
+                  format: html
+                  switcher: false
               - name: years
                 label: Years
                 type: string
               - name: note
                 label: Extra note (optional)
-                type: text
+                type: rich-text
+                options:
+                  format: html
+                  switcher: false
       - name: page_description
         label: Description for Google
         type: text
@@ -138,10 +180,16 @@ content:
     fields:
       - name: headline
         label: Page headline
-        type: string
+        type: rich-text
+        options:
+          format: html
+          switcher: false
       - name: intro
         label: Introduction paragraph
-        type: text
+        type: rich-text
+        options:
+          format: html
+          switcher: false
       - name: pdf
         label: CV file (PDF)
         description: Upload a new PDF here whenever you update your CV.

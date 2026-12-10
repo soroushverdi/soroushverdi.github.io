@@ -5,8 +5,8 @@ title: CV
 data: cv
 ---
     <div class="eyebrow">Curriculum Vitae</div>
-    <h1>{{ site.data.cv.headline | escape }}</h1>
-    <p class="lede">{{ site.data.cv.intro | escape }}</p>
+    <h1>{{ site.data.cv.headline | strip_newlines | replace: '</p><p>', '<br><br>' | replace: '<p>', '' | replace: '</p>', '' }}</h1>
+    <p class="lede">{{ site.data.cv.intro | strip_newlines | replace: '</p><p>', '<br><br>' | replace: '<p>', '' | replace: '</p>', '' }}</p>
     <div class="cv-actions">
       <a href="{{ site.data.cv.pdf }}" class="btn" download>Download CV (PDF) ↓</a>
       <a href="{{ site.data.site.linkedin }}" target="_blank" rel="noopener" class="btn ghost">LinkedIn ↗</a>

@@ -3,8 +3,8 @@ layout: default
 nav: index
 data: home
 ---
-    <h1>{{ site.data.home.headline | escape }}</h1>
-    <p class="lede">{{ site.data.home.intro | escape }}</p>
+    <h1>{{ site.data.home.headline | strip_newlines | replace: '</p><p>', '<br><br>' | replace: '<p>', '' | replace: '</p>', '' }}</h1>
+    <p class="lede">{{ site.data.home.intro | strip_newlines | replace: '</p><p>', '<br><br>' | replace: '<p>', '' | replace: '</p>', '' }}</p>
     <div class="links">
       <a class="lnk" href="research.html">Research →</a>
       <a class="lnk" href="cv.html">CV →</a>
@@ -16,7 +16,7 @@ data: home
         <div class="items">
 {% for a in site.data.research.areas %}          <div class="item">
             <h3><a href="research.html#area-{{ forloop.index }}">{{ a.title | escape }}</a></h3>
-            <p>{{ a.summary | escape }}</p>
+            <p>{{ a.summary | strip_newlines | replace: '</p><p>', '<br><br>' | replace: '<p>', '' | replace: '</p>', '' }}</p>
           </div>
 {% endfor %}        </div>
       </div>
