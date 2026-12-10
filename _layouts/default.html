@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+{% if page.nav == 'index' %}<title>{{ site.data.site.name | escape }} | {{ site.data.site.role | escape }}</title>{% else %}<title>{{ page.title | escape }} | {{ site.data.site.name | escape }}</title>{% endif %}
+<meta name="description" content="{{ site.data[page.data].page_description | escape }}" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="assets/favicon-48.png" sizes="48x48" type="image/png" />
+<link rel="apple-touch-icon" href="assets/favicon-180.png" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="shell">
+  <aside class="side">
+    <img class="portrait" src="{{ site.data.site.photo }}" alt="Portrait of {{ site.data.site.name | escape }}" />
+    <div class="name"><a href="index.html">{{ site.data.site.name | escape }}</a></div>
+    <div class="aff">{{ site.data.site.role | escape }}<br />{{ site.data.site.university | escape }}</div>
+    <nav aria-label="Main">
+      <a href="index.html"{% if page.nav == 'index' %} class="active" aria-current="page"{% endif %}>Home</a>
+      <a href="research.html"{% if page.nav == 'research' %} class="active" aria-current="page"{% endif %}>Research</a>
+      <a href="teaching.html"{% if page.nav == 'teaching' %} class="active" aria-current="page"{% endif %}>Teaching</a>
+      <a href="cv.html"{% if page.nav == 'cv' %} class="active" aria-current="page"{% endif %}>CV</a>
+    </nav>
+    <div class="contact">
+      <a href="mailto:{{ site.data.site.email | escape }}">{{ site.data.site.email | escape }}</a>
+      <a href="{{ site.data.site.linkedin }}" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </aside>
+  <main class="main">
+{{ content }}
+    <div class="copy">{{ site.data.site.footer | escape }}</div>
+  </main>
+</div>
+</body>
+</html>

@@ -1,88 +1,24 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Research | Soroush Verdi</title>
-<meta name="description" content="Research on value perception, judgment and decision-making, and the psychology of AI by Soroush Verdi." />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-<link rel="icon" href="assets/favicon-48.png" sizes="48x48" type="image/png" />
-<link rel="apple-touch-icon" href="assets/favicon-180.png" />
-<link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-<div class="shell">
-  <aside class="side">
-    <img class="portrait" src="assets/soroush.jpg" alt="Portrait of Soroush Verdi" />
-    <div class="name"><a href="index.html">Soroush Verdi</a></div>
-    <div class="aff">PhD candidate in Marketing<br />University of Groningen</div>
-    <nav aria-label="Main">
-      <a href="index.html">Home</a>
-      <a href="research.html" class="active" aria-current="page">Research</a>
-      <a href="teaching.html">Teaching</a>
-      <a href="cv.html">CV</a>
-    </nav>
-    <div class="contact">
-      <a href="mailto:s.verdi@rug.nl">s.verdi@rug.nl</a>
-      <a href="https://www.linkedin.com/in/soroushverdi/" target="_blank" rel="noopener">LinkedIn ↗</a>
-    </div>
-  </aside>
-  <main class="main">
+---
+layout: default
+nav: research
+title: Research
+data: research
+---
     <div class="eyebrow">Research</div>
-    <h1>What makes a choice feel worth it.</h1>
-    <p class="lede">My work lies at the intersection of behavioral science and judgment and decision-making. I'm particularly interested in how people think about value: how they interpret prices, justify spending, respond to incentives, and make sense of what feels fair or worthwhile. I study the psychological biases and mental shortcuts that guide these decisions, and explore why people sometimes make choices that seem inconsistent, or even irrational, on the surface.</p>
+    <h1>{{ site.data.research.headline | escape }}</h1>
+    <p class="lede">{{ site.data.research.intro | escape }}</p>
 
     <div class="block">
       <div class="row">
-        <div class="label">Research areas</div>
+        <div class="label">{{ site.data.research.areas_heading | escape }}</div>
         <div class="items">
-            <div class="item" id="value">
-              <h3>Value perception</h3>
-              <p class="area-body">How do people decide what something is worth? I examine the way prices are evaluated, how spending is mentally organized and justified, and how judgments of fairness and worth shape what we are willing to pay.</p>
-              <div class="tags"><span>Price Evaluation</span><span>Mental Accounting</span><span>Fairness &amp; Worth Judgments</span></div>
-            </div>
-            <div class="item" id="judgment">
-              <h3>Judgment &amp; decision-making</h3>
-              <p class="area-body">People weigh trade-offs, respond to incentives, and decide when to give. I study how these evaluations unfold, including the conditions under which incentives backfire and the motivations behind donation and prosocial decisions.</p>
-              <div class="tags"><span>Trade-off Evaluation</span><span>Incentive Response</span><span>Donation &amp; Prosocial Decisions</span></div>
-            </div>
-            <div class="item" id="ai">
-              <h3>Psychology of AI</h3>
-              <p class="area-body">As algorithms increasingly shape what we see and choose, I investigate how AI influences people's decisions, and the new biases that emerge when AI is involved in, or disclosed as part of, the choices we make.</p>
-              <div class="tags"><span>AI Influence on Decisions</span><span>Biases Caused by AI</span></div>
-            </div>
-        </div>
+{% for a in site.data.research.areas %}          <div class="item" id="area-{{ forloop.index }}">
+            <h3>{{ a.title | escape }}</h3>
+            <p class="area-body">{{ a.description | escape }}</p>
+            <div class="tags">{% for t in a.topics %}<span>{{ t | escape }}</span>{% endfor %}</div>
+          </div>
+{% endfor %}        </div>
       </div>
     </div>
 
-      <div class="block">
-        <div class="row">
-          <div class="label">Working papers</div>
-          <div class="items">
-            <div class="item">
-              <h3>The Cost of Transparency: When and How AI Disclosure Undermines Donation Appeals</h3>
-              <p class="auth"><b>Soroush Verdi</b>, Mehrad Moeini-Jazani, &amp; Norbert Schwarz</p>
-              <div class="status hot">● Invited for 2nd round of revision at JAMS</div>
-            </div>
-            <div class="item">
-              <h3>How AI Changes What People Value (1)</h3>
-              <p class="auth"><b>Soroush Verdi</b>, Mehrad Moeini-Jazani, Anne-Kathrin Klesse, &amp; Koert van Ittersum</p>
-              <div class="status">○ Data collection ongoing</div>
-            </div>
-            <div class="item">
-              <h3>How AI Changes What People Value (2)</h3>
-              <p class="auth"><b>Soroush Verdi</b> and co-authors</p>
-              <div class="status">○ Data collection ongoing</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    <div class="copy">© 2026 Soroush Verdi · University of Groningen, Groningen, NL</div>
-  </main>
-</div>
-</body>
-</html>
+{% include papers.html %}

@@ -1,0 +1,178 @@
+# Dashboard configuration for Pages CMS (pagescms.org).
+# You never need to edit this file. It only tells the dashboard which sentences you can change.
+media:
+  input: assets
+  output: /assets
+
+content:
+  - name: home
+    label: Home page
+    type: file
+    path: _data/home.yml
+    fields:
+      - name: headline
+        label: Big headline
+        type: string
+      - name: intro
+        label: Introduction paragraph
+        type: text
+        description: The paragraph under the headline.
+      - name: page_description
+        label: Description for Google
+        type: text
+        description: One or two sentences shown in Google search results.
+
+  - name: research
+    label: Research page
+    type: file
+    path: _data/research.yml
+    fields:
+      - name: headline
+        label: Page headline
+        type: string
+      - name: intro
+        label: Introduction paragraph
+        type: text
+      - name: areas_heading
+        label: Title above the research areas
+        type: string
+      - name: areas
+        label: Research areas
+        description: Each area appears on the Research page and, as a short summary, on the Home page. Use the arrows to reorder.
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Area name
+            type: string
+          - name: summary
+            label: Short summary (shown on the Home page)
+            type: text
+          - name: description
+            label: Full description (shown on the Research page)
+            type: text
+          - name: topics
+            label: Topics (small labels)
+            type: string
+            list: true
+      - name: page_description
+        label: Description for Google
+        type: text
+
+  - name: papers
+    label: Working papers
+    type: file
+    path: _data/papers.yml
+    fields:
+      - name: heading
+        label: Section title
+        type: string
+      - name: items
+        label: Papers
+        description: Shown on both the Home and Research pages. Add a new paper with the plus button.
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Paper title
+            type: text
+          - name: authors
+            label: Authors (full names)
+            type: text
+            description: Your own name is shown in bold automatically.
+          - name: status
+            label: Status
+            type: string
+            description: For example "Under review at ..." or "Data collection ongoing".
+          - name: highlight
+            label: Highlight this status (blue dot)
+            type: boolean
+
+  - name: teaching
+    label: Teaching page
+    type: file
+    path: _data/teaching.yml
+    fields:
+      - name: headline
+        label: Page headline
+        type: string
+      - name: intro
+        label: Introduction paragraph
+        type: text
+      - name: groups
+        label: Teaching groups
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Group name (for example Master's level)
+            type: string
+          - name: courses
+            label: Courses
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Course name
+                type: string
+              - name: role
+                label: Your role (for example Tutor)
+                type: string
+              - name: program
+                label: Program and university
+                type: string
+              - name: years
+                label: Years
+                type: string
+              - name: note
+                label: Extra note (optional)
+                type: text
+      - name: page_description
+        label: Description for Google
+        type: text
+
+  - name: cv
+    label: CV page
+    type: file
+    path: _data/cv.yml
+    fields:
+      - name: headline
+        label: Page headline
+        type: string
+      - name: intro
+        label: Introduction paragraph
+        type: text
+      - name: pdf
+        label: CV file (PDF)
+        description: Upload a new PDF here whenever you update your CV.
+        type: file
+      - name: page_description
+        label: Description for Google
+        type: text
+
+  - name: site
+    label: Name, photo, contact and footer
+    type: file
+    path: _data/site.yml
+    fields:
+      - name: name
+        label: Your name
+        type: string
+      - name: role
+        label: Your title
+        type: string
+      - name: university
+        label: University
+        type: string
+      - name: photo
+        label: Portrait photo
+        type: image
+      - name: email
+        label: Email address
+        type: string
+      - name: linkedin
+        label: LinkedIn address (full link)
+        type: string
+      - name: footer
+        label: Line at the bottom of every page
+        type: string

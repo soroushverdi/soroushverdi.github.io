@@ -1,0 +1,13 @@
+{% assign me = site.data.site.name | escape %}{% capture meb %}<b>{{ me }}</b>{% endcapture %}
+      <div class="block">
+        <div class="row">
+          <div class="label">{{ site.data.papers.heading | escape }}</div>
+          <div class="items">
+{% for p in site.data.papers.items %}            <div class="item">
+              <h3>{{ p.title | escape }}</h3>
+              <p class="auth">{{ p.authors | escape | replace: me, meb }}</p>
+              <div class="status{% if p.highlight %} hot{% endif %}">{% if p.highlight %}●{% else %}○{% endif %} {{ p.status | escape }}</div>
+            </div>
+{% endfor %}          </div>
+        </div>
+      </div>

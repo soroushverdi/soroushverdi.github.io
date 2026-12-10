@@ -1,38 +1,10 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Soroush Verdi | PhD Candidate in Marketing</title>
-<meta name="description" content="Soroush Verdi is a PhD candidate in Marketing at the University of Groningen, studying the psychology of value, judgment, and decision-making." />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-<link rel="icon" href="assets/favicon-48.png" sizes="48x48" type="image/png" />
-<link rel="apple-touch-icon" href="assets/favicon-180.png" />
-<link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-<div class="shell">
-  <aside class="side">
-    <img class="portrait" src="assets/soroush.jpg" alt="Portrait of Soroush Verdi" />
-    <div class="name"><a href="index.html">Soroush Verdi</a></div>
-    <div class="aff">PhD candidate in Marketing<br />University of Groningen</div>
-    <nav aria-label="Main">
-      <a href="index.html" class="active" aria-current="page">Home</a>
-      <a href="research.html">Research</a>
-      <a href="teaching.html">Teaching</a>
-      <a href="cv.html">CV</a>
-    </nav>
-    <div class="contact">
-      <a href="mailto:s.verdi@rug.nl">s.verdi@rug.nl</a>
-      <a href="https://www.linkedin.com/in/soroushverdi/" target="_blank" rel="noopener">LinkedIn ↗</a>
-    </div>
-  </aside>
-  <main class="main">
-    <h1>The psychology of value and judgment.</h1>
-    <p class="lede">I study how people think about value: how they interpret prices, justify spending, and decide what feels fair or worthwhile, and the psychological biases that make those choices surprisingly irrational.</p>
+---
+layout: default
+nav: index
+data: home
+---
+    <h1>{{ site.data.home.headline | escape }}</h1>
+    <p class="lede">{{ site.data.home.intro | escape }}</p>
     <div class="links">
       <a class="lnk" href="research.html">Research →</a>
       <a class="lnk" href="cv.html">CV →</a>
@@ -40,49 +12,14 @@
 
     <div class="block">
       <div class="row">
-        <div class="label">Research areas</div>
+        <div class="label">{{ site.data.research.areas_heading | escape }}</div>
         <div class="items">
-          <div class="item">
-            <h3><a href="research.html#value">Value perception</a></h3>
-            <p>Price evaluation, mental accounting, and judgments of fairness and worth.</p>
+{% for a in site.data.research.areas %}          <div class="item">
+            <h3><a href="research.html#area-{{ forloop.index }}">{{ a.title | escape }}</a></h3>
+            <p>{{ a.summary | escape }}</p>
           </div>
-          <div class="item">
-            <h3><a href="research.html#judgment">Judgment &amp; decision-making</a></h3>
-            <p>Trade-off evaluation, incentive response, and donation and prosocial decisions.</p>
-          </div>
-          <div class="item">
-            <h3><a href="research.html#ai">Psychology of AI</a></h3>
-            <p>How AI influences people's decisions, and the biases it introduces.</p>
-          </div>
-        </div>
+{% endfor %}        </div>
       </div>
     </div>
 
-      <div class="block">
-        <div class="row">
-          <div class="label">Working papers</div>
-          <div class="items">
-            <div class="item">
-              <h3>The Cost of Transparency: When and How AI Disclosure Undermines Donation Appeals</h3>
-              <p class="auth"><b>Soroush Verdi</b>, Mehrad Moeini-Jazani, &amp; Norbert Schwarz</p>
-              <div class="status hot">● Invited for 2nd round of revision at JAMS</div>
-            </div>
-            <div class="item">
-              <h3>How AI Changes What People Value (1)</h3>
-              <p class="auth"><b>Soroush Verdi</b>, Mehrad Moeini-Jazani, Anne-Kathrin Klesse, &amp; Koert van Ittersum</p>
-              <div class="status">○ Data collection ongoing</div>
-            </div>
-            <div class="item">
-              <h3>How AI Changes What People Value (2)</h3>
-              <p class="auth"><b>Soroush Verdi</b> and co-authors</p>
-              <div class="status">○ Data collection ongoing</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    <div class="copy">© 2026 Soroush Verdi · University of Groningen, Groningen, NL</div>
-  </main>
-</div>
-</body>
-</html>
+{% include papers.html %}

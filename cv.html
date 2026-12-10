@@ -1,46 +1,13 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>CV | Soroush Verdi</title>
-<meta name="description" content="Curriculum vitae of Soroush Verdi, PhD Candidate in Marketing at the University of Groningen." />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-<link rel="icon" href="assets/favicon-48.png" sizes="48x48" type="image/png" />
-<link rel="apple-touch-icon" href="assets/favicon-180.png" />
-<link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-<div class="shell">
-  <aside class="side">
-    <img class="portrait" src="assets/soroush.jpg" alt="Portrait of Soroush Verdi" />
-    <div class="name"><a href="index.html">Soroush Verdi</a></div>
-    <div class="aff">PhD candidate in Marketing<br />University of Groningen</div>
-    <nav aria-label="Main">
-      <a href="index.html">Home</a>
-      <a href="research.html">Research</a>
-      <a href="teaching.html">Teaching</a>
-      <a href="cv.html" class="active" aria-current="page">CV</a>
-    </nav>
-    <div class="contact">
-      <a href="mailto:s.verdi@rug.nl">s.verdi@rug.nl</a>
-      <a href="https://www.linkedin.com/in/soroushverdi/" target="_blank" rel="noopener">LinkedIn ↗</a>
-    </div>
-  </aside>
-  <main class="main">
+---
+layout: default
+nav: cv
+title: CV
+data: cv
+---
     <div class="eyebrow">Curriculum Vitae</div>
-    <h1>Curriculum vitae.</h1>
-    <p class="lede">A full record of my research, education, and academic activities. Download the PDF below.</p>
+    <h1>{{ site.data.cv.headline | escape }}</h1>
+    <p class="lede">{{ site.data.cv.intro | escape }}</p>
     <div class="cv-actions">
-      <a href="cv.pdf" class="btn" download>Download CV (PDF) ↓</a>
-      <a href="https://www.linkedin.com/in/soroushverdi/" target="_blank" rel="noopener" class="btn ghost">LinkedIn ↗</a>
+      <a href="{{ site.data.cv.pdf }}" class="btn" download>Download CV (PDF) ↓</a>
+      <a href="{{ site.data.site.linkedin }}" target="_blank" rel="noopener" class="btn ghost">LinkedIn ↗</a>
     </div>
-
-    <div class="copy">© 2026 Soroush Verdi · University of Groningen, Groningen, NL</div>
-  </main>
-</div>
-</body>
-</html>

@@ -1,0 +1,5 @@
+# You do not need to edit this file. Use the dashboard instead.
+title: Soroush Verdi
+exclude:
+  - README.md
+  - .pages.yml
