@@ -1,6 +1,8 @@
-page_description: Teaching by Soroush Verdi, PhD Candidate in Marketing at the University of Groningen.
 headline: Teaching & supervision.
-intro: Alongside my research, I teach and support students in marketing and the behavioral sciences at the University of Groningen, bringing questions of value, judgment, and decision-making into the classroom.
+intro: >-
+  Alongside my research, I teach and support students in marketing and the
+  behavioral sciences at the University of Groningen, bringing questions of
+  value, judgment, and decision-making into the classroom.
 groups:
   - label: Master's level
     courses:
@@ -8,7 +10,6 @@ groups:
         role: Guest Lecturer
         program: MSc. Multidisciplinary Course, University of Groningen
         years: 2026 – Present
-        note: ""
       - title: Master's Thesis
         role: First supervisor
         program: MSc. Marketing Management, University of Groningen
@@ -18,21 +19,27 @@ groups:
         role: Tutor
         program: MSc. Marketing Management, University of Groningen
         years: 2024 – Present
-        note: ""
+      - title: <p>Behavioral Decision Making</p>
+        role: Lecturer
+        program: <p>Pre-MSc Marketing, University of Groningen</p>
+        years: 2026 – Present
   - label: Bachelor's level
     courses:
       - title: Bachelor's Thesis
         role: First supervisor
         program: BSc. International Business, University of Groningen
         years: 2024 – Present
-        note: "<p>2025–2026 academic year: 16 students<br>2024–2025 academic year: 12 students</p>"
+        note: >-
+          <p>2025–2026 academic year: 16 students<br>2024–2025 academic year: 12
+          students</p>
       - title: Marketing for E&BE
         role: Tutor
         program: BSc. Economics & Business Economics, University of Groningen
         years: 2024 – Present
-        note: ""
       - title: Research Methodology for IB
         role: Tutor
         program: BSc. International Business, University of Groningen
         years: 2024 – Present
-        note: ""
+page_description: >-
+  Teaching by Soroush Verdi, PhD Candidate in Marketing at the University of
+  Groningen.
