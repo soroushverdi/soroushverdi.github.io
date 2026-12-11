@@ -10,6 +10,10 @@ groups:
         role: Guest Lecturer
         program: MSc. Multidisciplinary Course, University of Groningen
         years: 2026 – Present
+      - title: <p>Behavioral Decision Making</p>
+        role: Lecturer
+        program: <p>Pre-MSc Marketing, University of Groningen</p>
+        years: 2026 – Present
       - title: Master's Thesis
         role: First supervisor
         program: MSc. Marketing Management, University of Groningen
@@ -19,12 +23,12 @@ groups:
         role: Tutor
         program: MSc. Marketing Management, University of Groningen
         years: 2024 – Present
-      - title: <p>Behavioral Decision Making</p>
-        role: Lecturer
-        program: <p>Pre-MSc Marketing, University of Groningen</p>
-        years: 2026 – Present
   - label: Bachelor's level
     courses:
+      - title: <p>International Marketing for IB</p>
+        role: Tutor
+        program: <p>BSc. International Business, University of Groningen</p>
+        years: 2026 – Present
       - title: Bachelor's Thesis
         role: First supervisor
         program: BSc. International Business, University of Groningen
@@ -36,10 +40,6 @@ groups:
         role: Tutor
         program: BSc. Economics & Business Economics, University of Groningen
         years: 2024 – Present
-      - title: <p>International Marketing for IB</p>
-        role: Tutor
-        program: <p>BSc. International Business, University of Groningen</p>
-        years: 2026 – Present
       - title: Research Methodology for IB
         role: Tutor
         program: BSc. International Business, University of Groningen
